@@ -25,6 +25,13 @@
     </div>
     <br>
   @endif
+  @if ($data['company'])
+    <div class="text-base">
+      <strong>{{ __('Firma', [], $data['locale']) }}</strong><br>
+      {{ $data['company'] }}
+    </div>
+    <br>
+  @endif
   @if ($data['firstname'])
     <div class="text-base">
       <strong>{{ __('Vorname', [], $data['locale']) }}</strong><br>
@@ -50,13 +57,6 @@
     <div class="text-base">
       <strong>{{ __('Telefon', [], $data['locale']) }}</strong><br>
       {{ $data['phone'] }}
-    </div>
-    <br>
-  @endif
-  @if ($data['company'])
-    <div class="text-base">
-      <strong>{{ __('Firma', [], $data['locale']) }}</strong><br>
-      {{ $data['company'] }}
     </div>
     <br>
   @endif
