@@ -34,6 +34,14 @@
       />
     </form-group>
     <form-group>
+      <form-label id="company" :label="__('Firma')" />
+      <form-text-field 
+        v-model="form.company" 
+        :error="__(errors.company)"
+        @update:error="errors.company = $event"
+      />
+    </form-group>
+    <form-group>
       <form-label id="firstname" :label="__('Vorname')" :required="true" />
       <form-text-field 
         v-model="form.firstname" 
@@ -64,14 +72,6 @@
         v-model="form.phone" 
         :error="__(errors.phone)"
         @update:error="errors.phone = $event"
-      />
-    </form-group>
-    <form-group>
-      <form-label id="company" :label="__('Firma')" />
-      <form-text-field 
-        v-model="form.company" 
-        :error="__(errors.company)"
-        @update:error="errors.company = $event"
       />
     </form-group>
     <form-group>
